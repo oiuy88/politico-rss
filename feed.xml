@@ -6,8 +6,56 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Mon, 30 Nov 2026 11:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:00:31 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>The ECB’s next chief economist is a YouTuber</title>
+      <link>https://pro.politico.eu/news/228736</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228736</guid>
+      <description>30 Nov 2026 - Pro Article - By Johanna Treeck</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/34352912364_c8b7fefb0b_o-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>How the right won in Spain, in maps and charts</title>
+      <link>https://pro.politico.eu/news/228735</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228735</guid>
+      <description>30 Nov 2026 - By Lucia Mackenzie, Hanne Cokelaere</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/spain-election-charts-article01-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Brüsseler Fusion Kitchen</title>
+      <link>https://pro.politico.eu/news/228734</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228734</guid>
+      <description>30 Nov 2026 - Pro Newsletter - By Anouk Schlung</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Dokument: SPD will Deutschland aus Frontier-KI-Wettlauf heraushalten</title>
+      <link>https://pro.politico.eu/news/228733</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228733</guid>
+      <description>30 Nov 2026 - Pro Alert - By Jasper Bennink</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>US-Politik diskutiert härtere Chip-Exportkontrollen gegen China</title>
+      <link>https://pro.politico.eu/news/228732</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228732</guid>
+      <description>30 Nov 2026 - Pro Alert - By Ari Hawkins</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU must lead on robotics, Commission AI envoy says</title>
+      <link>https://pro.politico.eu/news/228731</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228731</guid>
+      <description>30 Nov 2026 - Pro Article - By Pieter Haeck</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-1246946458-scaled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Meta agrees to EU demands on reporting illegal content on its platforms</title>
       <link>https://pro.politico.eu/news/228730</link>
