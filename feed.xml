@@ -6,8 +6,40 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Mon, 30 Nov 2026 08:08:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:00:28 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Meta agrees to EU demands on reporting illegal content on its platforms</title>
+      <link>https://pro.politico.eu/news/228730</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228730</guid>
+      <description>30 Nov 2026 - Pro Alert - By Eliza Gkritsi</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Spain’s Sánchez quits as Socialist leader after election defeat</title>
+      <link>https://pro.politico.eu/news/228729</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228729</guid>
+      <description>30 Nov 2026 - By Aitor Hernández-Morales, Nacho Alarcón, Patricia Romero Revuelta</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2307037318.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU-Mitgliedstaaten wollen neue ETS-Schutzmaßnahmen für Exportunternehmen</title>
+      <link>https://pro.politico.eu/news/228728</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228728</guid>
+      <description>30 Nov 2026 - Pro Alert - By James Fernyhough</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/29/GettyImages-2267192800.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sanctioned Iranian bank fails in UK</title>
+      <link>https://pro.politico.eu/news/228727</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228727</guid>
+      <description>30 Nov 2026 - Pro Alert - By Eleanor Myers</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
     <item>
       <title>China hawks circulate revised chip export bills for US defense package</title>
       <link>https://pro.politico.eu/news/228726</link>
