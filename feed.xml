@@ -6,8 +6,536 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Thu, 03 Dec 2026 08:51:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:01:36 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Health committee adopts MDR position</title>
+      <link>https://pro.politico.eu/news/228970</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228970</guid>
+      <description>3 Dec 2026 - Pro Alert - By Claudia Chiappa</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>At least 9 killed, dozens injured in Ukraine as Russia ramps up daytime attacks</title>
+      <link>https://pro.politico.eu/news/228969</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228969</guid>
+      <description>3 Dec 2026 - By Veronika Melkozerova</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/03/GettyImages-2307417251-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>UK bans public sector from paying off hackers</title>
+      <link>https://pro.politico.eu/news/228968</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228968</guid>
+      <description>3 Dec 2026 - Pro Article - By Mizy Clifton, Sam Clark</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/03/GettyImages-1222804498-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>South Korean bank fined £200k for missing UK fraud check deadline</title>
+      <link>https://pro.politico.eu/news/228967</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228967</guid>
+      <description>3 Dec 2026 - Pro Alert - By Eleanor Myers</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU Commission networks go down, leaving officials in digital limbo</title>
+      <link>https://pro.politico.eu/news/228966</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228966</guid>
+      <description>3 Dec 2026 - Pro Article - By Sam Clark, Gerardo Fortuna</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/03/GettyImages-2199678923.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>9 countries call for nicotine flavor bans and plain packaging</title>
+      <link>https://pro.politico.eu/news/228965</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228965</guid>
+      <description>3 Dec 2026 - Pro Alert - By Dominic Giannini</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Les assureurs formulent douze propositions pour 2027 (dont la retraite par capitalisation)</title>
+      <link>https://pro.politico.eu/news/228964</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228964</guid>
+      <description>3 Dec 2026 - Pro Alert - By Sofiane Zaizoune</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Pflegebegleitung soll laut ungeeinten Änderungsanträgen früher starten</title>
+      <link>https://pro.politico.eu/news/228963</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228963</guid>
+      <description>3 Dec 2026 - Pro Alert - By Anton Dieckhoff, Louis Westendarp</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Big Tech urges encryption overhaul over AI threat</title>
+      <link>https://pro.politico.eu/news/228962</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228962</guid>
+      <description>3 Dec 2026 - Pro Article - By Thibault Krause</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/03/GettyImages-2233155410-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Will There Be Blood?</title>
+      <link>https://pro.politico.eu/news/228961</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228961</guid>
+      <description>3 Dec 2026 - By Sam Blewett</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Small Print</title>
+      <link>https://pro.politico.eu/news/228960</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228960</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Eleanor Myers, Elliot Gulliver-Needham, James Fitzgerald, Hannah Brenton</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Chip industry pays the price as Nvidia fallout mounts</title>
+      <link>https://pro.politico.eu/news/228959</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228959</guid>
+      <description>3 Dec 2026 - Pro Article - By Ari Hawkins</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/03/GettyImages-2307308839.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>France complicates Berlin and London’s missile plans</title>
+      <link>https://pro.politico.eu/news/228958</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228958</guid>
+      <description>3 Dec 2026 - Pro Article - By Chris Lunday, Laura Kayali</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2307051899.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>How to make the right choices for heating</title>
+      <link>https://pro.politico.eu/news/228957</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228957</guid>
+      <description>3 Dec 2026 - Pro Article - By Julien Soulet, vice president general manager EMEA, Solstice Advanced Materials</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/26/AdobeStock_1304729891-scaled.jpeg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Der schrecklich nette Herr Schweitzer</title>
+      <link>https://pro.politico.eu/news/228956</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228956</guid>
+      <description>3 Dec 2026 - By Rasmus Buchsteiner</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Du mercato dans l’air</title>
+      <link>https://pro.politico.eu/news/228955</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228955</guid>
+      <description>3 Dec 2026 - By Sarah Paillou</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Huang und sein Anwalt überzeugen den Kongress bislang nicht</title>
+      <link>https://pro.politico.eu/news/228954</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228954</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Julius Brinkmann</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>December ECB hike may be warranted, Finnish central bank boss says</title>
+      <link>https://pro.politico.eu/news/228953</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228953</guid>
+      <description>3 Dec 2026 - Pro Article - By Johanna Treeck</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-1953489184-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El informe dentro del informe de la UCO</title>
+      <link>https://pro.politico.eu/news/228952</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228952</guid>
+      <description>3 Dec 2026 - By Rafael Méndez</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Présidentielle : le gouvernement se prépare à faire face à la désinformation et aux ingérences dans la campagne</title>
+      <link>https://pro.politico.eu/news/228951</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228951</guid>
+      <description>3 Dec 2026 - By Marion Solletty, Émile Marzolf</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/Politico_France_FINAL_V2-copy-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>OpenAI to face UN review into climate impact</title>
+      <link>https://pro.politico.eu/news/228950</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228950</guid>
+      <description>3 Dec 2026 - Pro Article - By Mathieu Pollet</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2301209206-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Andy Burnham keeps starting ‘national conversations.’ This is what he needs to do next.</title>
+      <link>https://pro.politico.eu/news/228949</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228949</guid>
+      <description>3 Dec 2026 - By Noah Keate</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2307200383-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The EU’s shadow national security adviser</title>
+      <link>https://pro.politico.eu/news/228948</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228948</guid>
+      <description>3 Dec 2026 - By Gerardo Fortuna</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Nvidia’s rough new reality</title>
+      <link>https://pro.politico.eu/news/228947</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228947</guid>
+      <description>3 Dec 2026 - By Jamie Dettmer, Riya Misra, Charlie Mahtesian</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Why investing in rare diseases makes a difference</title>
+      <link>https://pro.politico.eu/news/228946</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228946</guid>
+      <description>30 Nov 2026 - Pro Article - By Durhane Wong-Rieger, president &amp; CEO, Canadian Organization for Rare Disorders, Dr Ruby Wang, founding director, LINTRIS Health; Author, China Cure</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Socialists cornered as EU conservatives refuse to shun the far right</title>
+      <link>https://pro.politico.eu/news/228945</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228945</guid>
+      <description>2 Dec 2026 - By Max Griera</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/03/GettyImages-2260185004-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>NATO’s fear of escalation divides allies on responding to Russia</title>
+      <link>https://pro.politico.eu/news/228944</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228944</guid>
+      <description>2 Dec 2026 - Pro Article - By Victor Jack</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2307866036-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Canada may one day thank Trump, envoy says</title>
+      <link>https://pro.politico.eu/news/228943</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228943</guid>
+      <description>2 Dec 2026 - Pro Article - By Mike Blanchfield</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2281261762-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>KI-Vergütung: Ja, nein, prüfen wir mal</title>
+      <link>https://pro.politico.eu/news/228942</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228942</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Larissa Kögl</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>ETS geht ab durch die Mitte</title>
+      <link>https://pro.politico.eu/news/228941</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228941</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Frederike Holewik</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Delay and dither</title>
+      <link>https://pro.politico.eu/news/228940</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228940</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Abby Wallace, Charlie Cooper, Nicholas Earl</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Electrify now</title>
+      <link>https://pro.politico.eu/news/228939</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228939</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Nicolas Camut</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>French effort to join German-UK missile project causes delays</title>
+      <link>https://pro.politico.eu/news/228938</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228938</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Sérène Nourrisson</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>German embassy damaged as Russia bombards Kyiv again</title>
+      <link>https://pro.politico.eu/news/228937</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228937</guid>
+      <description>2 Dec 2026 - By Daria Zakharova</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/14490996-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU Biotech Act needs food and feed and revolution, Danish minister says</title>
+      <link>https://pro.politico.eu/news/228936</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228936</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Ketrin Jochecová</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Macron poursuit son marathon</title>
+      <link>https://pro.politico.eu/news/228935</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228935</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Klara Durand</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>How Olli Rehn prepares for doomsday</title>
+      <link>https://pro.politico.eu/news/228934</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228934</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Kathryn Carlson</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>News in the AI overviews</title>
+      <link>https://pro.politico.eu/news/228933</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228933</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Frank Hersey</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Europe battles US drug pricing threats — and China’s biotech rise</title>
+      <link>https://pro.politico.eu/news/228932</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228932</guid>
+      <description>2 Dec 2026 - Pro Article - By Emma Pirnay</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2228063667-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Laumann verbreitet Pflege-Optimismus</title>
+      <link>https://pro.politico.eu/news/228931</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228931</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Louis Westendarp</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>We need to talk</title>
+      <link>https://pro.politico.eu/news/228930</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228930</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Graham Lanktree, Sophie Inge</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Patrons refroidis, Lagarde désirée</title>
+      <link>https://pro.politico.eu/news/228929</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228929</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Paul de Villepin</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Made in Europe in the spotlight</title>
+      <link>https://pro.politico.eu/news/228928</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228928</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Francesca Micheletti</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Beijing prepares to hit back at Brussels over CBAM</title>
+      <link>https://pro.politico.eu/news/228927</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228927</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Carlo Martuscelli</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Berlin verschärft seine Position zu „Made with Europe“</title>
+      <link>https://pro.politico.eu/news/228926</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228926</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Romanus Otte</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Center-right division brews over ETS deal</title>
+      <link>https://pro.politico.eu/news/228925</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228925</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Elena Giordano</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Putin’s hybrid war has already turned kinetic in this corner of Europe</title>
+      <link>https://pro.politico.eu/news/228924</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228924</guid>
+      <description>2 Dec 2026 - By Antoaneta Roussi</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/03/Black-Sea-drones-illustration-1-alt-color-2400.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Parliament to back ETS extension to long-haul flights</title>
+      <link>https://pro.politico.eu/news/228923</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228923</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Jordyn Dahl</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>AI models clear a new cyber hurdle</title>
+      <link>https://pro.politico.eu/news/228922</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228922</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Antoaneta Roussi</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Don’t tax tech more, top tech lobbyists say</title>
+      <link>https://pro.politico.eu/news/228921</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228921</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Pieter Haeck</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>BAROMÈTRE DU REJET : Lisnard séduit, Attal repousse</title>
+      <link>https://pro.politico.eu/news/228920</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228920</guid>
+      <description>2 Dec 2026 - Pro Article - By Élisa Bertholomey, Sarah Paillou</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2307282718-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>British ports make fresh compensation plea in light of EU agrifood deal</title>
+      <link>https://pro.politico.eu/news/228919</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228919</guid>
+      <description>2 Dec 2026 - Pro Article - By Sophie Inge</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2305042316.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>London Playbook PM: PMQs is worth watching again</title>
+      <link>https://pro.politico.eu/news/228918</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228918</guid>
+      <description>2 Dec 2026 - By Emilio Casalicchio</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>France braces for disinformation and interference in election campaign</title>
+      <link>https://pro.politico.eu/news/228917</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228917</guid>
+      <description>2 Dec 2026 - By Marion Solletty, Émile Marzolf</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/Politico_France_FINAL_V2-copy-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>From innovation to impact: Europe’s HIV access challenge</title>
+      <link>https://pro.politico.eu/news/228916</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228916</guid>
+      <description>2 Dec 2026 - Pro Article - By Luis Arosemena, senior vice president, head of Europe and international, ViiV Healthcare</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/25/v4-viiv.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>There’s money in ending farm pollution</title>
+      <link>https://pro.politico.eu/news/228915</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228915</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Fiona McNally</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Hurry up on Biotech Act, DG SANTE chief says</title>
+      <link>https://pro.politico.eu/news/228914</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228914</guid>
+      <description>3 Dec 2026 - Pro Newsletter - By Claudia Chiappa</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>First migrant deportations to Rwanda could take place in April, Greece says</title>
+      <link>https://pro.politico.eu/news/228913</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228913</guid>
+      <description>2 Dec 2026 - By Nektaria Stamouli, Hanne Cokelaere</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2259388637-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Cyber threats hang over French presidential race</title>
+      <link>https://pro.politico.eu/news/228912</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228912</guid>
+      <description>2 Dec 2026 - By Marion Solletty</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>US and Mexico closing in on interim trade deal</title>
+      <link>https://pro.politico.eu/news/228911</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228911</guid>
+      <description>2 Dec 2026 - Pro Article - By Daniel Desrochers, Oliver Ward, Ari Hawkins</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2250179226-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>9 countries ask for €12B in unused SAFE loans</title>
+      <link>https://pro.politico.eu/news/228910</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228910</guid>
+      <description>2 Dec 2026 - Pro Article - By Jacopo Barigazzi</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2245474601-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet</title>
+      <link>https://pro.politico.eu/news/228909</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228909</guid>
+      <description>2 Dec 2026 - Pro Article - By Pieter Haeck</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-1795427058-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Dokument: Neues China-Papier des VDA zeigt Offenheit für Handelsschutz</title>
+      <link>https://pro.politico.eu/news/228908</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228908</guid>
+      <description>2 Dec 2026 - Pro Alert - By Romanus Otte</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Pouvoir prolonger les centrales nucléaires est “structurant” pour l’avenir du mix énergétique, selon RTE</title>
+      <link>https://pro.politico.eu/news/228907</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228907</guid>
+      <description>2 Dec 2026 - Pro Article - By Aude Le Gentil</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-859789100-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>NATO-Treffen: Die Sorgen der Ostflanke</title>
+      <link>https://pro.politico.eu/news/228906</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228906</guid>
+      <description>2 Dec 2026 - Pro Newsletter - By Ferdinand Knapp</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Andy Burnham says he won’t be ‘breaking bread’ with Europe’s far right</title>
+      <link>https://pro.politico.eu/news/228905</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/228905</guid>
+      <description>2 Dec 2026 - By Isabel Loubser</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/02/GettyImages-2282182474-scaled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hightech-Agenda: Bisher nicht einmal 14 Prozent der Mittel ausgegeben</title>
       <link>https://pro.politico.eu/news/228904</link>
