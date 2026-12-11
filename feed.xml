@@ -6,8 +6,240 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Fri, 11 Dec 2026 08:12:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:13:11 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Document: EU automakers criticize ‘unrealistic’ Parliament IAA compromise</title>
+      <link>https://pro.politico.eu/news/229457</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229457</guid>
+      <description>11 Dec 2026 - Pro Alert - By Jordyn Dahl</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>US lawmakers push back against proposed EU tech tax</title>
+      <link>https://pro.politico.eu/news/229456</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229456</guid>
+      <description>11 Dec 2026 - Pro Alert - By Pieter Haeck</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU critical medicine rules clear final hurdle</title>
+      <link>https://pro.politico.eu/news/229455</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229455</guid>
+      <description>11 Dec 2026 - Pro Alert - By Emma Pirnay</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>US senators introduce bill to pressure foreign governments to help stop AI chip smuggling</title>
+      <link>https://pro.politico.eu/news/229454</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229454</guid>
+      <description>11 Dec 2026 - Pro Article - By Ari Hawkins</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/11/GettyImages-2298786579-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Crumbling crypto</title>
+      <link>https://pro.politico.eu/news/229453</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229453</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By James Fitzgerald, Eleanor Myers, Elliot Gulliver-Needham, Hannah Brenton</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Project third runway</title>
+      <link>https://pro.politico.eu/news/229452</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229452</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Sophie Inge, Graham Lanktree, Caroline Hug</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Bolt from the Blues … maybe</title>
+      <link>https://pro.politico.eu/news/229451</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229451</guid>
+      <description>11 Dec 2026 - By Andrew McDonald</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La lettre qui fait des vagues</title>
+      <link>https://pro.politico.eu/news/229450</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229450</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Arthur Nazaret</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Europe can put time on the patient’s side</title>
+      <link>https://pro.politico.eu/news/229449</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229449</guid>
+      <description>11 Dec 2026 - Pro Article - By Jérôme Bouyer, Senior Vice President, AbbVie</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/07/IMG_7028-1-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>German arms chief pushes back on strict ‘Buy European’ rules</title>
+      <link>https://pro.politico.eu/news/229448</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229448</guid>
+      <description>11 Dec 2026 - Pro Article - By Chris Lunday</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/09/GettyImages-1944841616-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La Cour de cass’-tête</title>
+      <link>https://pro.politico.eu/news/229447</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229447</guid>
+      <description>11 Dec 2026 - By Sarah Paillou</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Der Schwesig-Faktor für die Koalition</title>
+      <link>https://pro.politico.eu/news/229446</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229446</guid>
+      <description>11 Dec 2026 - By Carlotta Diederich</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>2027 : ce que le recours aux médias traditionnels dit des candidats</title>
+      <link>https://pro.politico.eu/news/229445</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229445</guid>
+      <description>11 Dec 2026 - By Nicolas Cossic</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/10/GettyImages-2307753819-copy-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU drugs agency chief candidate wants to shake up the regulator</title>
+      <link>https://pro.politico.eu/news/229444</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229444</guid>
+      <description>11 Dec 2026 - Pro Article - By Louis Westendarp, Andrea Thomas, Helen Collis</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/10/GettyImages-1230034959-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Thune ist die Aussicht auf einen Shutdown zu heikel</title>
+      <link>https://pro.politico.eu/news/229443</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229443</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Julius Brinkmann</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Han cantado Franco</title>
+      <link>https://pro.politico.eu/news/229442</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229442</guid>
+      <description>11 Dec 2026 - By Rafael Méndez, Patricia Romero Revuelta, Diego Rodríguez Veiga, Nacho Alarcón</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Müller will der Pharmaindustrie das Auto-Schicksal ersparen</title>
+      <link>https://pro.politico.eu/news/229441</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229441</guid>
+      <description>11 Dec 2026 - Pro Article - By Louis Westendarp, Andrea Thomas</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/10/GettyImages-1228686353-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Von der Leyen bets on a new-year budget deal</title>
+      <link>https://pro.politico.eu/news/229440</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229440</guid>
+      <description>11 Dec 2026 - By Sebastian Starcevic</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Andy Burnham wrestles with his 10-year manifesto</title>
+      <link>https://pro.politico.eu/news/229439</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229439</guid>
+      <description>11 Dec 2026 - By Dan Bloom</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Meloni’s rise as global right-wing power broker comes at a price</title>
+      <link>https://pro.politico.eu/news/229438</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229438</guid>
+      <description>11 Dec 2026 - By Marion Solletty</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/10/GettyImages-2307040511-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Two more major EU cash scandals rock Greek politics</title>
+      <link>https://pro.politico.eu/news/229437</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229437</guid>
+      <description>11 Dec 2026 - Pro Article - By Nektaria Stamouli</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/10/GettyImages-1245679899-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The horror! The horror! When scary movies meet politics</title>
+      <link>https://pro.politico.eu/news/229436</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229436</guid>
+      <description>11 Dec 2026 - By Paul Dallison</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/10/GettyImages-52324309-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The EU’s year of chaos arrives a month early</title>
+      <link>https://pro.politico.eu/news/229435</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229435</guid>
+      <description>11 Dec 2026 - By Nicholas Vinocur</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/11/GettyImages-2307306611-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The EU’s big budget summit was delayed. What now?</title>
+      <link>https://pro.politico.eu/news/229434</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229434</guid>
+      <description>11 Dec 2026 - By Gregorio Sorgi</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/11/GettyImages-2251857038-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Waste incineration in the ETS firing line</title>
+      <link>https://pro.politico.eu/news/229433</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229433</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Jakob Weizman</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Military mobility deal fallout</title>
+      <link>https://pro.politico.eu/news/229432</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229432</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Martina Sapio</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Müllers Plan für die EMA</title>
+      <link>https://pro.politico.eu/news/229431</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229431</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Anton Dieckhoff</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Bürokratieaufbau für Rohstoffabbau</title>
+      <link>https://pro.politico.eu/news/229430</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229430</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Tom Schmidtgen</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>DSA-Bericht: Meldung ohne Mehrwert</title>
+      <link>https://pro.politico.eu/news/229429</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229429</guid>
+      <description>11 Dec 2026 - Pro Newsletter - By Larissa Kögl</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
     <item>
       <title>Die Energie-Wunschliste der Länderchefs</title>
       <link>https://pro.politico.eu/news/229428</link>
