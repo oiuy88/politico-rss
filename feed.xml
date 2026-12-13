@@ -6,8 +6,16 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Sun, 13 Dec 2026 08:13:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:00:25 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Commission must be ‘put back in its place,’ says Lisnard</title>
+      <link>https://pro.politico.eu/news/229496</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229496</guid>
+      <description>13 Dec 2026 - By Hanne Cokelaere</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/13/GettyImages-2308635933.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Robots will rule the battlefield, says Ukraine’s former defense minister</title>
       <link>https://pro.politico.eu/news/229494</link>
