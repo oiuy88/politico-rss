@@ -6,8 +6,128 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Sat, 19 Dec 2026 11:12:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:31:55 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Mobile spyware used to target 2 POLITICO journalists</title>
+      <link>https://pro.politico.eu/news/229813</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229813</guid>
+      <description>17 Dec 2026 - By Antoaneta Roussi</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2016/08/politicooffice.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Kyiv’s early Christmas gift — leaked document shows what’s in the box</title>
+      <link>https://pro.politico.eu/news/229812</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229812</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Kate Tarczyńska</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Britain’s drugs spending drops, despite pledge to Donald Trump</title>
+      <link>https://pro.politico.eu/news/229811</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229811</guid>
+      <description>17 Dec 2026 - Pro Article - By Caroline Hug</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/17/GettyImages-2173103535-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Next EMA chief pledges scientific reliability</title>
+      <link>https://pro.politico.eu/news/229810</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229810</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Dominic Giannini</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>L’écologie : leur bonne résolution</title>
+      <link>https://pro.politico.eu/news/229809</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229809</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Aude Le Gentil</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Les ministres à l’Intérieur de vos messageries</title>
+      <link>https://pro.politico.eu/news/229808</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229808</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Tiphaine Saliou</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Burnham’s Lords plan draws warnings from peers and Buckingham Palace</title>
+      <link>https://pro.politico.eu/news/229807</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229807</guid>
+      <description>17 Dec 2026 - By Sam Blewett, Dan Bloom</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/17/GettyImages-2310363762.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>AI don’t want a lot for Christmas</title>
+      <link>https://pro.politico.eu/news/229806</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229806</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Frank Hersey</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Your 2026 in defense — wrapped</title>
+      <link>https://pro.politico.eu/news/229805</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229805</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Victor Jack</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Burnham needs the BoE to help Britons through a tough winter</title>
+      <link>https://pro.politico.eu/news/229804</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229804</guid>
+      <description>17 Dec 2026 - Pro Article - By Hannah Brenton</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/17/GettyImages-2306968768-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>London Playbook PM: How it’s (10-Year-P)landing</title>
+      <link>https://pro.politico.eu/news/229803</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229803</guid>
+      <description>17 Dec 2026 - By Emilio Casalicchio</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Ab durch die Länderkammer</title>
+      <link>https://pro.politico.eu/news/229802</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229802</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Anton Dieckhoff</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Comporti’s Xmas wishlist for MISP</title>
+      <link>https://pro.politico.eu/news/229801</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229801</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Kathryn Carlson</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU research fund takes shape</title>
+      <link>https://pro.politico.eu/news/229800</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229800</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Tommaso Lecca</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>What the EU’s TikTok mega-fine tells us about 2027</title>
+      <link>https://pro.politico.eu/news/229799</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229799</guid>
+      <description>18 Dec 2026 - Pro Newsletter - By Pieter Haeck</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
     <item>
       <title>FCC challenges Europe’s satellite ‘protectionism’</title>
       <link>https://pro.politico.eu/news/229798</link>
