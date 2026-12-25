@@ -6,8 +6,64 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Fri, 25 Dec 2026 12:01:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:00:39 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Westminster’s Christmas dinner traditions</title>
+      <link>https://pro.politico.eu/news/229986</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229986</guid>
+      <description>25 Dec 2026 - By Andrew McDonald</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Demis Hassabis: The Deep Mind</title>
+      <link>https://pro.politico.eu/news/229985</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229985</guid>
+      <description>25 Dec 2026 - By Kathryn Carlson</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/Demis-Hassabis.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Von der Leyen’s sack full of gifts</title>
+      <link>https://pro.politico.eu/news/229982</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229982</guid>
+      <description>25 Dec 2026 - By Mari Eccles</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Trump tells NBC he will sign chip export control legislation</title>
+      <link>https://pro.politico.eu/news/229981</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229981</guid>
+      <description>25 Dec 2026 - Pro Article - By Owen Dahlkamp, Megan Messerly</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Christmas food and drink rituals of Westminster</title>
+      <link>https://pro.politico.eu/news/229980</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229980</guid>
+      <description>25 Dec 2026 - By Andrew McDonald</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/24/GettyImages-2308560840-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Turkey theory: The enduring French political myth about Christmas dinner</title>
+      <link>https://pro.politico.eu/news/229979</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229979</guid>
+      <description>25 Dec 2026 - By Victor Goury-Laffont</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/23/GettyImages-3162676-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Congress pressing forward on more chips bills, veto or not</title>
+      <link>https://pro.politico.eu/news/229978</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229978</guid>
+      <description>24 Dec 2026 - Pro Article - By Ari Hawkins</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/24/GettyImages-2295480065-scaled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Dutch court bans sales of Meta smartglasses</title>
       <link>https://pro.politico.eu/news/229977</link>
