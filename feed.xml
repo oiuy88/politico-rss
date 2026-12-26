@@ -6,8 +6,32 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Sat, 26 Dec 2026 08:18:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:00:30 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Russia targets Kyiv after Christmas truce ends</title>
+      <link>https://pro.politico.eu/news/229989</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229989</guid>
+      <description>26 Dec 2026 - By Mari Eccles</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/26/GettyImages-2310770153-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Christophe Fouquet: The Linchpin</title>
+      <link>https://pro.politico.eu/news/229988</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229988</guid>
+      <description>26 Dec 2026 - By Kathryn Carlson</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/Christophe-Fouquet.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>EU and NATO rally behind Finland after it shot down Russian missile</title>
+      <link>https://pro.politico.eu/news/229987</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229987</guid>
+      <description>25 Dec 2026 - Pro Alert - By Martina Sapio</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/25/Belgaimage-152605061-scaled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Westminster’s Christmas dinner traditions</title>
       <link>https://pro.politico.eu/news/229986</link>
