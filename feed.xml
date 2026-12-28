@@ -6,8 +6,40 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Sun, 27 Dec 2026 14:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:33:51 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>Bookending the year</title>
+      <link>https://pro.politico.eu/news/229996</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229996</guid>
+      <description>28 Dec 2026 - By Sam Francis</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Blue Devils coming for Brussels</title>
+      <link>https://pro.politico.eu/news/229995</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229995</guid>
+      <description>28 Dec 2026 - By Max Griera</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Cataluña y la tregua de los langostinos</title>
+      <link>https://pro.politico.eu/news/229994</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229994</guid>
+      <description>28 Dec 2026 - By Kike A. Pretel, Patricia Romero Revuelta</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The best books Westminster read in 2026</title>
+      <link>https://pro.politico.eu/news/229993</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/229993</guid>
+      <description>28 Dec 2026 - By Sam Francis</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/27/GettyImages-3259789-scaled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israel vows to continue strikes ‘without mercy’ after killing top Hezbollah commander</title>
       <link>https://pro.politico.eu/news/229992</link>
