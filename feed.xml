@@ -6,8 +6,72 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Tue, 29 Dec 2026 14:00:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:03:29 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>The blockbuster POLITICO quiz of the year</title>
+      <link>https://pro.politico.eu/news/230019</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230019</guid>
+      <description>30 Dec 2026 - By POLITICO</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/28/Quiz-2026.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>POLITICO London Playbook awards 2026</title>
+      <link>https://pro.politico.eu/news/230018</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230018</guid>
+      <description>30 Dec 2026 - By Andrew McDonald</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/23/GettyImages-2310468068-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Brussels imposes new deforestation rules amid fierce backlash from trade partners</title>
+      <link>https://pro.politico.eu/news/230017</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230017</guid>
+      <description>30 Dec 2026 - Pro Article - By Marianne Gros</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/23/GettyImages-452167584-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>10 charts that explain Europe’s 2026 — and what comes next</title>
+      <link>https://pro.politico.eu/news/230016</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230016</guid>
+      <description>30 Dec 2026 - By Hanne Cokelaere, Lucia Mackenzie</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/29/GettyImages-2253604625-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The political cost of rising prices</title>
+      <link>https://pro.politico.eu/news/230015</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230015</guid>
+      <description>30 Dec 2026 - By Lucia Mackenzie, Hanne Cokelaere</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://api.politico.eu/images/og-image.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Putin condemns US attack on ‘sovereign and independent UN member state’</title>
+      <link>https://pro.politico.eu/news/230014</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230014</guid>
+      <description>29 Dec 2026 - By Daria Zakharova</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/29/GettyImages-2310973492-scaled.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Starshield limits on Ukraine aid Russia, top drone commander says</title>
+      <link>https://pro.politico.eu/news/230013</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230013</guid>
+      <description>29 Dec 2026 - Pro Article - By Veronika Melkozerova</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/29/GettyImages-2197957368.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Brussels clears way for major EU Parliament renovation</title>
+      <link>https://pro.politico.eu/news/230012</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230012</guid>
+      <description>29 Dec 2026 - By Hanne Cokelaere</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/29/GettyImages-2287361655-scaled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Europe’s manufacturers take their patent fight to Brussels</title>
       <link>https://pro.politico.eu/news/230011</link>
