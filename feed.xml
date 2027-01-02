@@ -6,8 +6,16 @@
     <title>POLITICO Pro Articles</title>
     <link>https://pro.politico.eu/</link>
     <description>Articles collected from POLITICO Pro metadata</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:12:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:10:27 +0000</lastBuildDate>
     <language>en</language>
+    <item>
+      <title>US and Israel strike Iran — with days of attacks expected</title>
+      <link>https://pro.politico.eu/news/230049</link>
+      <guid isPermaLink="false">https://pro.politico.eu/news/230049</guid>
+      <description>2 Jan 2027 - Pro Alert - By Paul McLeary, Giselle Ruhiyyih Ewing</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.politico.eu/cdn-cgi/image/width=1316,height=714,fit=cover,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/07/GettyImages-2269543761-1.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russia is breaking ceasefire, Ukraine says</title>
       <link>https://pro.politico.eu/news/230048</link>
